@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "data_status": "draft_pending_verification",
+  "awards": [
+    {
+      "title": "Best Innovation Award",
+      "event": "Sengundar Engineering College Hackathon",
+      "year": "<VERIFY_YEAR>",
+      "verification_note": "Verify exact event name, year, and award wording."
+    },
+    {
+      "title": "Second Prize",
+      "event": "Sona College Project Expo",
+      "year": "2026",
+      "verification_note": "Verify exact event name and project presented."
+    },
+    {
+      "title": "Third Prize",
+      "event": "Government College of Engineering Salem solo performance",
+      "year": "<VERIFY_YEAR>",
+      "verification_note": "Verify exact event name, category, and year."
+    }
+  ],
+  "participations": [
+    {
+      "description": "Participation in KPR Hackathon",
+      "year": "<VERIFY_YEAR>"
+    },
+    {
+      "description": "Participation in SRM Hackathon",
+      "year": "<VERIFY_YEAR>"
+    }
+  ],
+  "academic_activities": [
+    {
+      "category": "Paper Presentations",
+      "count": 2,
+      "details": "<ADD_VERIFIED_TITLES_AND_EVENTS>"
+    },
+    {
+      "category": "Project Expos",
+      "count": 2,
+      "details": "<ADD_VERIFIED_TITLES_AND_EVENTS>"
+    },
+    {
+      "category": "Ideathons",
+      "count": 1,
+      "details": "<ADD_VERIFIED_EVENT_DETAILS>"
+    }
+  ]
+}

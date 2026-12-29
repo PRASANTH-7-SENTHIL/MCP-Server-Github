@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "data_status": "draft_pending_verification",
+  "projects": [
+    {
+      "id": "ai-emergency-response-lora",
+      "name": "AI-Intelligent Emergency Response and Ambulance Navigation System Using LoRa Communication",
+      "type": "Final-year engineering project",
+      "status": "in_development",
+      "summary": "Final-year engineering project combining LoRa communication, GPS, and a web/software stack for emergency response and ambulance navigation.",
+      "technologies": [
+        "ESP32",
+        "LoRa",
+        "GPS",
+        "Python",
+        "Firebase",
+        "React",
+        "OpenStreetMap"
+      ],
+      "live_url": null,
+      "github_url": "<PLACEHOLDER_REPO_URL>",
+      "verification_notes": [
+        "Status is in development; do not describe proposed features as completed.",
+        "Add verified implemented features and GitHub repository URL once available."
+      ]
+    },
+    {
+      "id": "sems",
+      "name": "Smart Employee Management System (SEMS)",
+      "type": "Full-stack web application",
+      "status": "verification_needed",
+      "summary": "Employee management web application with role-based access control for HR, Team Lead, and Employee roles.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "JWT"
+      ],
+      "features": [
+        "Role-based access control for HR, Team Lead, and Employee roles"
+      ],
+      "live_url": "https://sems2026.vercel.app",
+      "github_url": "<PLACEHOLDER_REPO_URL>",
+      "verification_notes": [
+        "Confirm final completion status (completed vs ongoing) and add architecture overview and GitHub repo URL."
+      ]
+    },
+    {
+      "id": "weather-smart-irrigation",
+      "name": "Weather Based Smart Irrigation System",
+      "type": "IoT hardware and web project",
+      "status": "verification_needed",
+      "summary": "IoT-based smart irrigation system supporting automatic control and website-based manual control using environmental sensors.",
+      "technologies": [
+        "ESP32",
+        "Soil moisture sensor",
+        "Rain sensor",
+        "Humidity sensor",
+        "ThingSpeak",
+        "Firebase"
+      ],
+      "features": [
+        "Automatic irrigation control",
+        "Website-based manual control"
+      ],
+      "live_url": null,
+      "github_url": "<PLACEHOLDER_REPO_URL>",
+      "verification_notes": [
+        "Confirm completion status and add GitHub repo URL if public."
+      ]
+    },
+    {
+      "id": "ai-smart-education-system",
+      "name": "AI Smart Education System",
+      "type": "AI web application",
+      "status": "verification_needed",
+      "summary": "AI-powered education web platform built with Next.js, Firebase, Gemini, and Teachable Machine.",
+      "technologies": [
+        "Next.js",
+        "Firebase",
+        "Gemini",
+        "Teachable Machine"
+      ],
+      "live_url": "https://ai-smart-education-system-1egk.vercel.app",
+      "github_url": "<PLACEHOLDER_REPO_URL>",
+      "verification_notes": [
+        "Confirm completion status, key implemented features, and GitHub repo URL."
+      ]
+    },
+    {
+      "id": "labtech",
+      "name": "LABTech",
+      "type": "Government laboratory record digitization project",
+      "status": "in_development",
+      "summary": "Project focused on digitizing government laboratory records across mobile and web interfaces.",
+      "technologies": [
+        "React Native",
+        "Expo",
+        "React",
+        "TypeScript",
+        "Vite",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "live_url": null,
+      "github_url": "<PLACEHOLDER_REPO_URL>",
+      "verification_notes": [
+        "Status is in development; do not describe planned features as already implemented."
+      ]
+    }
+  ],
+  "planned_projects": []
+}

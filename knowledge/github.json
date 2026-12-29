@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "data_status": "draft_pending_verification",
+  "username": "prasanth-7-senthil",
+  "profile_url": "https://github.com/prasanth-7-senthil",
+  "api_base_url": "https://api.github.com",
+  "access_mode": "read_only_public",
+  "featured_repositories": [],
+  "verification_notes": [
+    "Replace <YOUR_GITHUB_USERNAME> with the actual GitHub username (or set GITHUB_USERNAME in environment variables).",
+    "Optionally list featured public repository names after confirming them."
+  ]
+}

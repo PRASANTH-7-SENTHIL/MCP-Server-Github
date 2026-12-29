@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "data_status": "draft_pending_verification",
+  "internships": [
+    {
+      "organization": "Salem Steel Plant – Steel Authority of India Limited (SAIL)",
+      "designation": "<VERIFY_EXACT_DESIGNATION>",
+      "period": "11–24 December 2025",
+      "areas_exposed": [
+        "SMS",
+        "HRM",
+        "CRM",
+        "Stainless Steel Blanking Line"
+      ],
+      "responsibilities": null,
+      "responsibilities_note": "Not provided — add verified responsibilities and certificate wording before public release.",
+      "verification_notes": [
+        "Verify exact designation and certificate wording before publishing."
+      ]
+    }
+  ],
+  "leadership": [
+    {
+      "role": "Student President",
+      "period": "2026",
+      "organization": "Mahendra Engineering College (verify exact body)",
+      "responsibilities": null
+    },
+    {
+      "role": "Department Association Secretary",
+      "period": "2026–2027",
+      "organization": "Electrical and Electronics Engineering Department (verify exact wording)",
+      "responsibilities": null
+    }
+  ],
+  "entrepreneurship": [
+    {
+      "role": "Co-founder / Senior Software Developer",
+      "organization": "Innovtrix",
+      "period": "<VERIFY_START_AND_END_DATES>",
+      "responsibilities": null,
+      "verification_notes": [
+        "Verify exact dates, role title, and responsibilities before publication."
+      ]
+    },
+    {
+      "role": "Founder & CEO",
+      "organization": "PS-TEX",
+      "period": "<VERIFY_START_AND_END_DATES>",
+      "responsibilities": null,
+      "verification_notes": [
+        "Verify exact dates, business description, and responsibilities before publication."
+      ]
+    }
+  ]
+}

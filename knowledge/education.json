@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "data_status": "draft_pending_verification",
+  "education": [
+    {
+      "degree": "Bachelor of Engineering (B.E.)",
+      "field_of_study": "Electrical and Electronics Engineering",
+      "institution": "Mahendra Engineering College",
+      "start_year": 2023,
+      "end_year": 2027,
+      "period": "2023–2027",
+      "status": "Final-year student (in progress)",
+      "cgpa": 8.34
+    }
+  ],
+  "verification_notes": [
+    "Verify official degree name, location, and graduation month before public release."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "data_status": "draft_pending_verification",
+  "note": "Only publish skills that the candidate can confidently demonstrate in a technical interview.",
+  "categories": {
+    "programming": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
+    "frontend": [
+      "React",
+      "Next.js",
+      "Vite",
+      "Tailwind CSS"
+    ],
+    "backend": [
+      "FastAPI",
+      "Flask",
+      "Node.js",
+      "Express"
+    ],
+    "cloud_and_devops": [
+      "AWS EC2",
+      "AWS S3",
+      "IAM",
+      "CloudWatch",
+      "VPC",
+      "RDS",
+      "Docker",
+      "Jenkins",
+      "GitHub Actions",
+      "Terraform basics"
+    ],
+    "database": [
+      "Firebase",
+      "MySQL",
+      "MongoDB",
+      "PostgreSQL"
+    ],
+    "ai": [
+      "Generative AI",
+      "RAG",
+      "Hugging Face",
+      "Gemini API",
+      "YOLO"
+    ],
+    "hardware_and_iot": [
+      "ESP32",
+      "Arduino",
+      "Sensors",
+      "LoRa",
+      "ThingSpeak"
+    ]
+  },
+  "verification_notes": [
+    "Review every listed skill to ensure interview readiness and add proficiency levels only if verified."
+  ]
+}

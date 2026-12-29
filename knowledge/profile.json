@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "data_status": "draft_pending_verification",
+  "name": "Prasanth S.",
+  "headline": "Final-Year EEE Student | Aspiring AI Engineer, Python & Software Developer, IoT Builder",
+  "current_status": "Final-year undergraduate student",
+  "degree": "Bachelor of Engineering – Electrical and Electronics Engineering",
+  "institution": "Mahendra Engineering College",
+  "academic_period": "2023–2027",
+  "career_interests": [
+    "AI Engineering",
+    "Python Development",
+    "Software Engineering",
+    "IoT"
+  ],
+  "portfolio_url": "https://prasanthsenthil.vercel.app",
+  "github_username": "prasanth-7-senthil",
+  "summary": "Final-year Bachelor of Engineering student in Electrical and Electronics Engineering at Mahendra Engineering College (2023–2027) interested in AI Engineering, Python Development, Software Engineering, and IoT.",
+  "contact": {
+    "email": "<PLACEHOLDER_PUBLIC_EMAIL>",
+    "linkedin_url": "https://www.linkedin.com/in/prasanthsenthil7/",
+    "portfolio_url": "https://prasanthsenthil.vercel.app",
+    "github_url": "https://github.com/prasanth-7-senthil"
+  },
+  "verification_notes": [
+    "Replace github_username placeholder with the actual public GitHub username before deployment.",
+    "Add public-safe contact links (avoid private phone numbers or home addresses).",
+    "Confirm summary wording and headline before public release."
+  ]
+}

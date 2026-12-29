@@ -1,0 +1,294 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-main: #050510;
+  --color-bg-sidebar: #08091B;
+  --color-bg-panel: #0C1025;
+  --color-bg-card: #10152D;
+  --color-accent-purple: #563BFF;
+  --color-accent-blue: #386BFF;
+  --color-border-subtle: #22294B;
+  --color-text-primary: #F5F6FF;
+  --color-text-secondary: #A4AAC7;
+  --color-status-success: #20C997;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #050510;
+    color: #F5F6FF;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22294B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333E6E;
+}
+
+/* Subtle ambient glow behind center welcome orb */
+.welcome-radial-glow {
+  background: radial-gradient(
+    circle at 50% 34%,
+    rgba(86, 59, 255, 0.22) 0%,
+    rgba(56, 107, 255, 0.08) 28%,
+    rgba(5, 5, 16, 0) 64%
+  );
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #563BFF 0%, #386BFF 100%);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(90deg, #9C88FF 0%, #6D7CFF 50%, #569BFF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.orb-glow {
+  box-shadow:
+    0 0 0 10px rgba(86, 59, 255, 0.12),
+    0 0 0 20px rgba(56, 107, 255, 0.06),
+    0 0 60px rgba(86, 59, 255, 0.55);
+}
+
+.btn-glow {
+  box-shadow: 0 4px 20px rgba(86, 59, 255, 0.35);
+}
+
+@keyframes message-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-message-in {
+  animation: message-in 0.24s ease-out forwards;
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.04);
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3.4s ease-in-out infinite;
+}
+
+@keyframes typing-bounce {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.typing-dot-1 {
+  animation: typing-bounce 1.2s infinite ease-in-out;
+}
+.typing-dot-2 {
+  animation: typing-bounce 1.2s infinite ease-in-out 0.15s;
+}
+.typing-dot-3 {
+  animation: typing-bounce 1.2s infinite ease-in-out 0.3s;
+}
+
+/* GitHub-style dark README rendering */
+.github-readme {
+  color: #e6edf3;
+  font-size: 14px;
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+
+.github-readme h1,
+.github-readme h2,
+.github-readme h3,
+.github-readme h4 {
+  color: #f0f6fc;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 1.25em;
+  margin-bottom: 0.6em;
+}
+
+.github-readme h1 {
+  font-size: 1.65em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #22294b;
+}
+
+.github-readme h2 {
+  font-size: 1.3em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #22294b;
+}
+
+.github-readme h3 {
+  font-size: 1.1em;
+}
+
+.github-readme h1[align="center"],
+.github-readme h2[align="center"],
+.github-readme h3[align="center"],
+.github-readme p[align="center"] {
+  text-align: center;
+  border-bottom: none;
+}
+
+.github-readme p {
+  margin: 0.65em 0;
+}
+
+.github-readme p[align="center"] img {
+  display: inline-block;
+  margin: 4px;
+}
+
+.github-readme img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.github-readme img[align="right"] {
+  float: right;
+  margin: 0 0 12px 16px;
+  max-width: min(320px, 45%);
+}
+
+@media (max-width: 640px) {
+  .github-readme img[align="right"] {
+    float: none;
+    display: block;
+    margin: 12px auto;
+    max-width: 100%;
+  }
+}
+
+.github-readme a {
+  color: #7c8cff;
+  text-decoration: none;
+}
+
+.github-readme a:hover {
+  text-decoration: underline;
+}
+
+.github-readme hr {
+  border: 0;
+  border-top: 1px solid #22294b;
+  margin: 1.25em 0;
+  clear: both;
+}
+
+.github-readme ul,
+.github-readme ol {
+  margin: 0.6em 0;
+  padding-left: 1.6em;
+}
+
+.github-readme ul {
+  list-style-type: disc;
+}
+
+.github-readme ol {
+  list-style-type: decimal;
+}
+
+.github-readme li {
+  margin: 0.25em 0;
+}
+
+.github-readme code {
+  background: #08091b;
+  border: 1px solid #22294b;
+  border-radius: 5px;
+  padding: 0.15em 0.4em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85em;
+  color: #e6edf3;
+}
+
+.github-readme pre {
+  background: #08091b;
+  border: 1px solid #22294b;
+  border-radius: 10px;
+  padding: 14px;
+  overflow-x: auto;
+  margin: 0.8em 0;
+}
+
+.github-readme pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.github-readme blockquote {
+  border-left: 3px solid #563bff;
+  padding: 0.2em 0 0.2em 1em;
+  color: #a4aac7;
+  margin: 0.8em 0;
+}
+
+.github-readme table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.8em 0;
+  display: block;
+  overflow-x: auto;
+}
+
+.github-readme th,
+.github-readme td {
+  border: 1px solid #22294b;
+  padding: 6px 12px;
+  text-align: left;
+}
+
+.github-readme th {
+  background: #10152d;
+  font-weight: 600;
+}
+
+.github-readme::after {
+  content: "";
+  display: table;
+  clear: both;
+}
